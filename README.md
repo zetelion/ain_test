@@ -2,8 +2,6 @@
 - I’m an entrepreneur publishing new pitch with title, industry, funding amount and location.
 - I as investor have settings with preferred industries, preferred location and min and max investment, and I want to receive notifications for every matching pitch with summary.
 
----
-
 # Solution
 
 ## Event flow
@@ -48,8 +46,6 @@ We can use pure DB filters with Doctrine with joins or, according to database st
 - Retry handling
 - Failure isolation
 
----
-
 # Implementation
 
 ## Components to create or use
@@ -92,8 +88,6 @@ We can use pure DB filters with Doctrine with joins or, according to database st
   - email_status (sent, failed)
   - opened_at
   - clicked_at
-
----
 
 # Testing plan
 
